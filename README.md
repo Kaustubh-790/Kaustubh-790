@@ -33,8 +33,8 @@ Currently learning deeper system design, distributed systems, and DSA.
 
 `real-time systems` · `backend scaling` · `multiplayer infrastructure` · `performance engineering`
 
-Repository: https://github.com/Kaustubh-790/Tempo
-Live Demo: https://chess-server-six.vercel.app
+Repository: [Tempo](https://github.com/Kaustubh-790/Tempo)<br>
+Live Demo: [tempo-live.vercel.app](https://chess-server-six.vercel.app)
 
 ---
 
@@ -52,9 +52,8 @@ Live Demo: https://chess-server-six.vercel.app
 
 `marketplace systems` · `backend workflows` · `payments` · `real-time infrastructure`
 
-Repository: Private Repo
-Live Demo: https://kariighar.onrender.com/
-(render instance may take ~30 seconds to wake up)
+Repository: Private Repo<br>
+Live Demo: [kariighar.onrender.com](https://kariighar.onrender.com/) (render instance may take ~30 seconds to wake up)
 
 ---
 
@@ -101,7 +100,6 @@ Live Demo: https://kariighar.onrender.com/
 - Distributed systems fundamentals
 - Deeper system design
 - Redis internals
-
 - Backend performance engineering
 
 ---
