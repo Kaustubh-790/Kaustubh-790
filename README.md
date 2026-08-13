@@ -19,9 +19,9 @@ I enjoy building systems that solve real operational problems, with a strong int
 
 ## Tech Stack
 
-**Backend:** Node.js · Express · JavaScript · Socket.IO · Redis · MongoDB
-**Familiar With:** React · Vite · Firebase
-**Infrastructure:** Docker · PM2 · AWS EC2 · Nginx
+**Backend:** Node.js · Express · JavaScript · Socket.IO · Redis · MongoDB<br/>
+**Familiar With:** React · Vite · Firebase<br/>
+**Infrastructure:** Docker · PM2 · AWS EC2 · Nginx<br/>
 
 ---
 
